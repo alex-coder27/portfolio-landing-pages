@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Barbearia Black — Estilo, confiança e o cuidado que você merece. Agende seu horário na barbearia mais exclusiva da cidade.">
+    <title>Barbearia Black | Estilo e Sofisticação</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Open+Sans:wght@300;400&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <div class="logo">BARBEARIA BLACK</div>
+            <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav" id="nav" aria-label="Menu principal">
+                <a href="#hero" class="nav__link">Início</a>
+                <a href="#servicos" class="nav__link">Serviços</a>
+                <a href="#sobre" class="nav__link">Sobre</a>
+                <a href="#contato" class="nav__link">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container hero__content">
+                <h1>Onde a Tradição Encontra a <span>Excelência</span></h1>
+                <p>Estilo, confiança e o cuidado que você merece. Agende seu horário na barbearia mais exclusiva da
+                    cidade.</p>
+                <a href="#contato" class="btn">AGENDAR AGORA</a>
+            </div>
+        </section>
+
+        <section id="servicos" class="section">
+            <div class="container">
+                <h2 class="section-title">Nossos <span>Serviços</span></h2>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <h3>Corte Moderno</h3>
+                        <p>Técnicas avançadas para o seu estilo, do clássico ao degradê perfeito.</p>
+                    </article>
+                    <article class="service-card">
+                        <h3>Barba de Respeito</h3>
+                        <p>Alinhamento, hidratação profunda e o relaxamento da toalha quente.</p>
+                    </article>
+                    <article class="service-card">
+                        <h3>Combo Premium</h3>
+                        <p>Cabelo, barba e sobrancelha com um atendimento de elite.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="section section--dark">
+            <div class="container">
+                <div class="about__content">
+                    <div class="about__text">
+                        <h2 class="section-title section-title--left">Nossa <span>História</span></h2>
+                        <p>A Barbearia Black nasceu para o homem que não abre mão da sofisticação. Localizada no coração
+                            da cidade, oferecemos um refúgio para quem busca não apenas um serviço, mas uma experiência
+                            de cuidado e bem-estar.</p>
+                        <p class="mt-md">Nossos barbeiros são especialistas em visuais que transmitem autoridade e
+                            confiança.</p>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&q=80&w=800"
+                        alt="Interior da Barbearia Black" class="about__img" width="800" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section id="depoimentos" class="section">
+            <div class="container">
+                <h2 class="section-title">Quem <span>Frequenta</span></h2>
+                <div class="testimonials-grid">
+                    <blockquote class="testimonial-item">
+                        <p>"O melhor ambiente que já frequentei. O atendimento é impecável e o resultado sempre supera
+                            as expectativas."</p>
+                        <footer class="testimonial-item__author">— Ricardo Silva</footer>
+                    </blockquote>
+                    <blockquote class="testimonial-item">
+                        <p>"Lugar de extremo bom gosto. Profissionais que realmente entendem de visagismo masculino."
+                        </p>
+                        <footer class="testimonial-item__author">— Marcos Oliveira</footer>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section">
+            <div class="container">
+                <h2 class="section-title">Fale <span>Conosco</span></h2>
+                <div class="contact__flex">
+                    <form class="contact__form" action="https://formspree.io/f/ID_USER" method="POST" novalidate>
+                        <input type="text" name="nome" placeholder="Seu Nome" required>
+                        <input type="email" name="email" placeholder="Seu E-mail" required>
+                        <textarea name="mensagem" placeholder="Sua Mensagem" rows="5"></textarea>
+                        <button type="submit" class="btn btn--full">ENVIAR MENSAGEM</button>
+                    </form>
+                    <address class="contact__info">
+                        <h3 class="contact__title">Localização &amp; Horários</h3>
+                        <p>Av. Principal, 1234 — Centro</p>
+                        <p>Segunda a Sexta: 09h às 20h</p>
+                        <p>Sábado: 09h às 18h</p>
+                        <p class="contact__whatsapp">WhatsApp: (11) 99999-9999</p>
+                    </address>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Barbearia Black. Todos os direitos reservados. Desenvolvido com foco na excelência.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/menu.js"></script>
+    <script src="assets/js/animations.js"></script>
+</body>
+
+</html>

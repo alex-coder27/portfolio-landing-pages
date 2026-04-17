@@ -1,0 +1,182 @@
+.btn {
+    display: inline-block;
+    background-color: var(--clr-orange);
+    color: var(--clr-black);
+    padding: 20px 40px;
+    font-family: var(--ff-display);
+    font-weight: 900;
+    font-size: var(--fs-lg);
+    border-radius: var(--radius-sm);
+    transition: transform var(--transition), background-color var(--transition);
+    cursor: pointer;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background-color: var(--clr-orange-dk);
+}
+
+.btn:focus-visible {
+    outline: 3px solid var(--clr-orange);
+    outline-offset: 4px;
+}
+
+.countdown {
+    display: flex;
+    gap: var(--space-sm);
+    margin: var(--space-lg) 0;
+}
+
+.countdown__item {
+    background: var(--clr-surface);
+    border: 1px solid var(--clr-orange);
+    padding: 10px 15px;
+    text-align: center;
+    border-radius: var(--radius-sm);
+    font-size: var(--fs-sm);
+    color: var(--clr-text-muted);
+    min-width: 70px;
+}
+
+.countdown__item span {
+    display: block;
+    font-family: var(--ff-display);
+    font-weight: 700;
+    color: var(--clr-orange);
+    font-size: var(--fs-xl);
+    line-height: 1;
+    margin-bottom: 4px;
+}
+
+.learn-card {
+    background: var(--clr-surface);
+    padding: 40px;
+    border-radius: var(--radius-md);
+    border-left: 4px solid var(--clr-orange);
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.learn-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-glow);
+}
+
+.learn-card h3 {
+    color: var(--clr-orange);
+    margin-bottom: var(--space-sm);
+}
+
+.module-item {
+    display: flex;
+    align-items: center;
+    padding: 25px;
+    border-bottom: 1px solid var(--clr-border);
+    transition: background-color var(--transition);
+}
+
+.module-item:hover {
+    background: var(--clr-surface);
+}
+
+.module-item h3 {
+    color: var(--clr-white);
+    margin-bottom: 4px;
+}
+
+.module-item__number {
+    font-family: var(--ff-display);
+    font-size: var(--fs-2xl);
+    font-weight: 900;
+    color: var(--clr-orange);
+    margin-right: var(--space-lg);
+    min-width: 50px;
+}
+
+.instructor__quote {
+    margin-top: var(--space-md);
+    padding-left: var(--space-md);
+    border-left: 3px solid var(--clr-orange);
+    font-style: italic;
+    color: var(--clr-text-muted);
+}
+
+.price-box {
+    border: 2px solid var(--clr-orange);
+    padding: var(--space-xl);
+    display: inline-block;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-orange);
+    text-align: center;
+}
+
+.price-box h2 {
+    color: var(--clr-white);
+    margin-bottom: var(--space-xs);
+}
+
+.price-box__old {
+    text-decoration: line-through;
+    color: var(--clr-text-dim);
+    font-size: var(--fs-xl);
+}
+
+.price-box__label {
+    color: var(--clr-text-muted);
+    margin-top: 4px;
+}
+
+.price-box__value {
+    font-family: var(--ff-display);
+    font-size: 4rem;
+    font-weight: 900;
+    color: var(--clr-orange);
+    margin: var(--space-xs) 0;
+    line-height: 1;
+}
+
+.price-box__cash {
+    color: var(--clr-text-muted);
+    margin-bottom: var(--space-lg);
+}
+
+.price-box__guarantee {
+    margin-top: var(--space-md);
+    font-size: var(--fs-xs);
+    color: var(--clr-text-dim);
+}
+
+.nav__link {
+    color: var(--clr-text-muted);
+    margin-left: 25px;
+    font-size: var(--fs-sm);
+    transition: color var(--transition);
+}
+
+.nav__link:hover {
+    color: var(--clr-orange);
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 28px;
+    height: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.hamburger span {
+    display: block;
+    height: 2px;
+    width: 100%;
+    background-color: var(--clr-orange);
+    border-radius: 2px;
+    transition: var(--transition);
+}
+
+.hamburger.open span:nth-child(1) { transform: translateY(9px) rotate(45deg); }
+.hamburger.open span:nth-child(2) { opacity: 0; }
+.hamburger.open span:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }

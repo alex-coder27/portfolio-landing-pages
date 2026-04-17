@@ -1,0 +1,84 @@
+@media (max-width: 968px) {
+    .hero__text h1 {
+        font-size: var(--fs-3xl);
+    }
+
+    .hero__inner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .countdown {
+        justify-content: center;
+    }
+
+    .instructor {
+        flex-direction: column;
+        padding: 40px;
+        text-align: center;
+        gap: var(--space-lg);
+    }
+
+    .instructor img {
+        width: 200px;
+        height: 260px;
+    }
+
+    .instructor__quote {
+        text-align: left;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .section-title {
+        font-size: var(--fs-2xl);
+    }
+
+    .hero__text h1 {
+        font-size: 2.2rem;
+    }
+
+    .price-box {
+        padding: var(--space-lg) var(--space-md);
+    }
+
+    .price-box__value {
+        font-size: 2.8rem;
+    }
+
+    .module-item__number {
+        font-size: var(--fs-xl);
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .nav {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background-color: var(--clr-surface);
+        padding: var(--space-md) var(--space-lg);
+        z-index: 99;
+    }
+
+    .nav.open {
+        display: flex;
+    }
+
+    .nav__link {
+        margin-left: 0;
+        padding: 12px 0;
+        border-bottom: 1px solid var(--clr-border);
+        font-size: var(--fs-base);
+    }
+
+    .nav__link:last-child {
+        border-bottom: none;
+    }
+}

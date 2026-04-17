@@ -1,0 +1,102 @@
+.btn {
+    display: inline-block;
+    padding: 15px 40px;
+    background-color: var(--clr-gold);
+    color: var(--clr-black);
+    font-family: var(--ff-display);
+    font-weight: 700;
+    font-size: var(--fs-sm);
+    letter-spacing: 0.05em;
+    border-radius: var(--radius-xs);
+    transition: background-color var(--transition), transform var(--transition);
+    cursor: pointer;
+    border: none;
+}
+
+.btn:hover {
+    background-color: var(--clr-gold-lt);
+    transform: translateY(-3px);
+}
+
+.btn:focus-visible {
+    outline: 3px solid var(--clr-gold);
+    outline-offset: 4px;
+}
+
+.btn--full {
+    width: 100%;
+    text-align: center;
+    margin-top: 0;
+}
+
+.service-card {
+    background-color: var(--clr-surface);
+    padding: 40px;
+    text-align: center;
+    border-bottom: 3px solid transparent;
+    transition: border-color var(--transition), transform var(--transition);
+}
+
+.service-card:hover {
+    border-bottom-color: var(--clr-gold);
+    transform: translateY(-10px);
+}
+
+.service-card h3 {
+    color: var(--clr-gold);
+    margin-bottom: var(--space-sm);
+}
+
+.testimonial-item {
+    background-color: var(--clr-surface);
+    padding: 30px;
+    border-radius: var(--radius-sm);
+    font-style: italic;
+}
+
+.testimonial-item__author {
+    color: var(--clr-gold);
+    margin-top: var(--space-sm);
+    font-style: normal;
+}
+
+.contact__form input,
+.contact__form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: var(--space-md);
+    background: var(--clr-surface);
+    border: 1px solid var(--clr-border);
+    color: var(--clr-white);
+    border-radius: var(--radius-xs);
+    transition: border-color var(--transition);
+}
+
+.contact__form input:focus,
+.contact__form textarea:focus {
+    outline: none;
+    border-color: var(--clr-gold);
+}
+
+.contact__title {
+    color: var(--clr-gold);
+    margin-bottom: var(--space-md);
+}
+
+.contact__whatsapp {
+    margin-top: var(--space-md);
+    font-weight: bold;
+}
+
+.hamburger span {
+    display: block;
+    height: 2px;
+    width: 100%;
+    background-color: var(--clr-gold);
+    border-radius: 2px;
+    transition: var(--transition);
+}
+
+.hamburger.open span:nth-child(1) { transform: translateY(9px) rotate(45deg); }
+.hamburger.open span:nth-child(2) { opacity: 0; }
+.hamburger.open span:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
